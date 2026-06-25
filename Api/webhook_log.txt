@@ -1,0 +1,220 @@
+Array
+(
+    [code] => 00
+    [desc] => success
+    [data] => Array
+        (
+            [orderCode] => 123
+            [amount] => 3000
+            [description] => VQRIO123
+            [accountNumber] => 12345678
+            [reference] => TF230204212323
+            [transactionDateTime] => 2023-02-04 18:25:00
+            [paymentLinkId] => 124c33293c43417ab7879e14c8d9eb18
+            [code] => 00
+            [desc] => Thành công
+            [counterAccountBankId] => 
+            [counterAccountBankName] => 
+            [counterAccountName] => 
+            [counterAccountNumber] => 
+            [virtualAccountName] => 
+            [virtualAccountNumber] => 
+            [currency] => VND
+        )
+
+    [signature] => afcb39b9af50c519a3798d917c036ef336b4b715674f00a75663eeed0a2daba8
+)
+Array
+(
+    [code] => 00
+    [desc] => success
+    [success] => 1
+    [data] => Array
+        (
+            [accountNumber] => 0982125230
+            [amount] => 199000
+            [description] => Phong 405 HD202606223
+            [reference] => FT26166959860255
+            [transactionDateTime] => 2026-06-15 22:01:42
+            [virtualAccountNumber] => 
+            [counterAccountBankId] => 01203001
+            [counterAccountBankName] => 
+            [counterAccountName] => TRAN ANH DUNG
+            [counterAccountNumber] => 9982125230
+            [virtualAccountName] => 
+            [currency] => VND
+            [orderCode] => 2231781535653
+            [paymentLinkId] => 5ee60c6d99fc4977b40da3787190ce36
+            [code] => 00
+            [desc] => success
+        )
+
+    [signature] => 83f19417d45914a5934a3ae4611ae520628048e4973746ee0eedd4d44abd7d91
+)
+Array
+(
+    [code] => 00
+    [desc] => success
+    [success] => 1
+    [data] => Array
+        (
+            [accountNumber] => 0982125230
+            [amount] => 199000
+            [description] => Phong 405 HD202606223
+            [reference] => FT26167800453509
+            [transactionDateTime] => 2026-06-15 22:07:49
+            [virtualAccountNumber] => 
+            [counterAccountBankId] => 01203001
+            [counterAccountBankName] => 
+            [counterAccountName] => TRAN ANH DUNG
+            [counterAccountNumber] => 9982125230
+            [virtualAccountName] => 
+            [currency] => VND
+            [orderCode] => 2231781536040
+            [paymentLinkId] => 342a23c40cdf437289ddc78c86b45174
+            [code] => 00
+            [desc] => success
+        )
+
+    [signature] => 534e3ab198ef6cd12f01d197d997b1573fdf3f2f84eac26e7a02170086f78a15
+)
+Array
+(
+    [code] => 00
+    [desc] => success
+    [success] => 1
+    [data] => Array
+        (
+            [accountNumber] => 0982125230
+            [amount] => 199000
+            [description] => Phong 405 HD202606223
+            [reference] => FT26167289818407
+            [transactionDateTime] => 2026-06-15 22:15:22
+            [virtualAccountNumber] => 
+            [counterAccountBankId] => 01203001
+            [counterAccountBankName] => 
+            [counterAccountName] => TRAN ANH DUNG
+            [counterAccountNumber] => 9982125230
+            [virtualAccountName] => 
+            [currency] => VND
+            [orderCode] => 2231781536491
+            [paymentLinkId] => 9d33ca80d468406589f5b23a45a98831
+            [code] => 00
+            [desc] => success
+        )
+
+    [signature] => 834ae40dd436ab62b6855fb097fafc4b22272f48cbcae8237df969442fea5973
+)
+ĐÃ CẬP NHẬT THÀNH CÔNG HÓA ĐƠN: 2231781536491
+Array
+(
+    [code] => 00
+    [desc] => success
+    [success] => 1
+    [data] => Array
+        (
+            [accountNumber] => 0982125230
+            [amount] => 199000
+            [description] => Phong 405 HD202606224
+            [reference] => FT26167468620641
+            [transactionDateTime] => 2026-06-15 22:50:04
+            [virtualAccountNumber] => 
+            [counterAccountBankId] => 01203001
+            [counterAccountBankName] => 
+            [counterAccountName] => TRAN ANH DUNG
+            [counterAccountNumber] => 9982125230
+            [virtualAccountName] => 
+            [currency] => VND
+            [orderCode] => 224
+            [paymentLinkId] => 09f94892fbd7422488406309432fea99
+            [code] => 00
+            [desc] => success
+        )
+
+    [signature] => 44c0a2ae8d72f1128d7237d5455ae5d04b604e45fc8169f3b0bb482f3d0515e2
+)
+ĐÃ CẬP NHẬT THÀNH CÔNG HÓA ĐƠN: 224
+Array
+(
+    [code] => 00
+    [desc] => success
+    [success] => 1
+    [data] => Array
+        (
+            [accountNumber] => 0982125230
+            [amount] => 199000
+            [description] => Phong 405 HD202606225
+            [reference] => FT26167403032714
+            [transactionDateTime] => 2026-06-16 11:41:06
+            [virtualAccountNumber] => 
+            [counterAccountBankId] => 01203001
+            [counterAccountBankName] => 
+            [counterAccountName] => TRAN ANH DUNG
+            [counterAccountNumber] => 9982125230
+            [virtualAccountName] => 
+            [currency] => VND
+            [orderCode] => 225
+            [paymentLinkId] => 73cc0adee8b04240ae321f5b71e743a2
+            [code] => 00
+            [desc] => success
+        )
+
+    [signature] => 15eb97a1b3b112b7852a29819df5defc1d449a98fb5c8a690130ebb957b6d56d
+)
+ĐÃ CẬP NHẬT HÓA ĐƠN VÀ LƯU THANH TOÁN: 225
+Array
+(
+    [code] => 00
+    [desc] => success
+    [success] => 1
+    [data] => Array
+        (
+            [accountNumber] => 0982125230
+            [amount] => 199000
+            [description] => Phong 405 HD202606226
+            [reference] => FT26167049693852
+            [transactionDateTime] => 2026-06-16 12:05:33
+            [virtualAccountNumber] => 
+            [counterAccountBankId] => 01203001
+            [counterAccountBankName] => 
+            [counterAccountName] => TRAN ANH DUNG
+            [counterAccountNumber] => 9982125230
+            [virtualAccountName] => 
+            [currency] => VND
+            [orderCode] => 226
+            [paymentLinkId] => 16a04402c6754461b8a30b4e244d9b73
+            [code] => 00
+            [desc] => success
+        )
+
+    [signature] => a9a4a800ef33e2455e49748526845df4696292bd25cc7a237858e3885df42180
+)
+ĐÃ CẬP NHẬT HÓA ĐƠN VÀ LƯU THANH TOÁN: 226
+Array
+(
+    [code] => 00
+    [desc] => success
+    [success] => 1
+    [data] => Array
+        (
+            [accountNumber] => 0982125230
+            [amount] => 199000
+            [description] => Phong 405 HD202606228
+            [reference] => FT26167254904776
+            [transactionDateTime] => 2026-06-16 12:13:34
+            [virtualAccountNumber] => 
+            [counterAccountBankId] => 01203001
+            [counterAccountBankName] => 
+            [counterAccountName] => TRAN ANH DUNG
+            [counterAccountNumber] => 9982125230
+            [virtualAccountName] => 
+            [currency] => VND
+            [orderCode] => 228
+            [paymentLinkId] => 988aa53baa3144f08c40ef09c023551d
+            [code] => 00
+            [desc] => success
+        )
+
+    [signature] => 528a2d81ea02c5ad29e9ed7d03b21d6f63a4e2f14fcc48682dd25f22d23ded89
+)
+ĐÃ CẬP NHẬT HÓA ĐƠN VÀ LƯU THANH TOÁN: 228
