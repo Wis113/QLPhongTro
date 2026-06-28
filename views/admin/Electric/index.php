@@ -69,16 +69,17 @@
             <h5 class="m-0 font-weight-bold text-primary"><i class="fa fa-bolt title-icon me-2"></i>Chỉ số điện </h5>
         </div>
         <div class="card-body">
-            <div class="table-responsive">
-                <table class="table table-bordered table-hover">
+            <div class="table-responsive table-chi-so-wrap">
+                <table class="table table-bordered table-hover table-chi-so">
                   <thead class="table-light">
     <tr>
-        <th class="text-center">STT</th>
-        <th class="text-center">Thời gian</th> <th class="text-center">Phòng</th>
-        <th class="text-center">Chỉ số điện cũ</th>
-        <th class="text-center">Chỉ số điện mới</th>
-        <th class="text-center">Sử dụng</th>
-        <th class="text-center">Hành động</th>
+        <th class="text-center col-stt">STT</th>
+        <th class="text-center col-thoigian">Thời gian</th>
+        <th class="text-center col-phong">Phòng</th>
+        <th class="text-center col-cu">Chỉ số điện cũ</th>
+        <th class="text-center col-moi">Chỉ số điện mới</th>
+        <th class="text-center col-sudung">Sử dụng</th>
+        <th class="text-center col-action">Hành động</th>
     </tr>
 </thead>
                   <tbody>
@@ -86,10 +87,10 @@
  
     <form action="admin.php?controller=electric&action=updateElectric" method="POST">
         <tr>
-            <td class="text-center"><?= $index + 1 ?></td>
-            <td class="text-center"><?= $thang . '/' . $nam ?></td>
-            <td class="text-center"><?= $item['ten_phong'] ?></td>
-         <td class="text-center">
+            <td class="text-center col-stt"><?= $index + 1 ?></td>
+            <td class="text-center col-thoigian"><?= $thang . '/' . $nam ?></td>
+            <td class="text-center col-phong fw-semibold"><?= $item['ten_phong'] ?></td>
+         <td class="text-center col-cu">
     <input type="hidden" name="id" value="<?= $item['hoa_don_id'] ?? '' ?>"> 
     <input type="hidden" name="hop_dong_id" value="<?= $item['hop_dong_id'] ?? '' ?>">
     <input type="hidden" name="thang" value="<?= $thang ?>">
@@ -99,19 +100,19 @@
     $so_cu = !empty($item['chi_so_dien_cu_hien_thi']) ? $item['chi_so_dien_cu_hien_thi'] : ($item['chi_so_dien_dau_ky'] ?? 0);
     ?>
     
-    <input type="number" name="chi_so_cu" class="form-control" 
+    <input type="number" name="chi_so_cu" class="form-control form-control-sm input-chi-so" 
            value="<?= $so_cu ?>" 
            readonly>
 </td>
-            <td class="text-center">
-                <input type="number" name="chi_so_moi" class="form-control input-moi" 
+            <td class="text-center col-moi">
+                <input type="number" name="chi_so_moi" class="form-control form-control-sm input-moi input-chi-so" 
                        value="<?= $item['chi_so_dien_moi'] ?? '' ?>" 
-                       placeholder="0" required>
+                       placeholder="0" required inputmode="numeric">
             </td>
-            <td class="text-center font-weight-bold su-dung"></td>
-            <td class="text-center">
-                <button type="submit" class="btn btn-primary btn-sm">
-                    <i class="fa fa-save"></i> Lưu
+            <td class="text-center font-weight-bold su-dung col-sudung"></td>
+            <td class="text-center col-action">
+                <button type="submit" class="btn btn-primary btn-sm btn-luu-chi-so">
+                    <i class="fa fa-save"></i><span class="btn-luu-text"> Lưu</span>
                 </button>
             </td>
         </tr>

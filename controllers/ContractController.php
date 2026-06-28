@@ -81,9 +81,11 @@ class ContractController
                     'dieu_khoan' => $_POST['dieu_khoan']
                 ];
 
-                if ($this->contractModel->contract_cap_nhat($id, $data)) {
-                    header("Location: admin.php?controller=contract&thong_bao=updated");
-                    exit();
+                $thanh_vien_ghep = $_POST['thanh_vien_ghep'] ?? [];
+
+                if ($this->contractModel->contract_cap_nhat($id, $data, $thanh_vien_ghep)) {
+                header("Location: admin.php?controller=contract&thong_bao=updated");
+                exit();
                 }
             }
             header("Location: admin.php?controller=contract&thong_bao=error");
@@ -104,6 +106,7 @@ class ContractController
         $hd = $this->contractModel->contract_lay_theo_id($id);
 
         $tat_ca_phong = $this->contractModel->contract_lay_tat_ca_phong_ho_tro_sua($id);
+        $danh_sach_user = $this->contractModel->contract_lay_tai_khoan_nguoi_thue();
         require_once './views/admin/Contract/edit.php';
     }
 

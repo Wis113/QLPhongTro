@@ -67,17 +67,17 @@
     <div class="card-body">
    
         
-        <div class="table-responsive">
-            <table class="table table-bordered table-hover">
+        <div class="table-responsive table-chi-so-wrap">
+            <table class="table table-bordered table-hover table-chi-so">
                 <thead class="table-light">
                     <tr>
-                        <th class="text-center">STT</th>
-                        <th class="text-center">Thời gian</th>
-                        <th class="text-center">Phòng</th>
-                        <th class="text-center">Chỉ số nước cũ</th>
-                        <th class="text-center">Chỉ số nước mới</th>
-                        <th class="text-center">Sử dụng</th>
-                        <th class="text-center">Hành động</th>
+                        <th class="text-center col-stt">STT</th>
+                        <th class="text-center col-thoigian">Thời gian</th>
+                        <th class="text-center col-phong">Phòng</th>
+                        <th class="text-center col-cu">Chỉ số nước cũ</th>
+                        <th class="text-center col-moi">Chỉ số nước mới</th>
+                        <th class="text-center col-sudung">Sử dụng</th>
+                        <th class="text-center col-action">Hành động</th>
                     </tr>
                 </thead>
                 <tbody>
@@ -89,20 +89,20 @@
                             <input type="hidden" name="thang" value="<?= $thang ?>">
                             <input type="hidden" name="nam" value="<?= $nam ?>">
                             
-                            <td class="text-center"><?= $index + 1 ?></td>
-                            <td class="text-center"><?= !empty($item['thang']) ? ($item['thang'] . '/' . $item['nam']) : ($thang . '/' . $nam) ?></td>
-                            <td class="text-center"><?= $item['ten_phong'] ?></td>
+                            <td class="text-center col-stt"><?= $index + 1 ?></td>
+                            <td class="text-center col-thoigian"><?= !empty($item['thang']) ? ($item['thang'] . '/' . $item['nam']) : ($thang . '/' . $nam) ?></td>
+                            <td class="text-center col-phong fw-semibold"><?= $item['ten_phong'] ?></td>
                             
-                        <td class="text-center">
-<input type="number" name="chi_so_nuoc_cu" class="form-control" 
+                        <td class="text-center col-cu">
+<input type="number" name="chi_so_nuoc_cu" class="form-control form-control-sm input-chi-so" 
        value="<?= $item['chi_so_nuoc_cu_hien_thi'] ?>" readonly>
 </td>
-                          <td class="text-center">
-    <input type="number" name="chi_so_nuoc_moi" class="form-control input-moi" 
+                          <td class="text-center col-moi">
+    <input type="number" name="chi_so_nuoc_moi" class="form-control form-control-sm input-moi input-chi-so" 
            value="<?= !empty($item['chi_so_nuoc_moi']) ? $item['chi_so_nuoc_moi'] : '' ?>" 
-           placeholder="0" required>
+           placeholder="0" required inputmode="numeric">
 </td>
-         <td class="text-center su-dung">
+         <td class="text-center su-dung col-sudung">
     <?php 
         if (!empty($item['chi_so_nuoc_moi']) && $item['chi_so_nuoc_moi'] > 0) {
             $cu = $item['chi_so_nuoc_cu_hien_thi'] ?? 0; 
@@ -114,11 +114,9 @@
         }
     ?>
 </td>
- 
-</td>
-                         <td class="text-center align-middle">
-    <button type="submit" class="btn btn-primary btn-sm">
-        <i class="fa fa-save"></i> Lưu
+                         <td class="text-center align-middle col-action">
+    <button type="submit" class="btn btn-primary btn-sm btn-luu-chi-so">
+        <i class="fa fa-save"></i><span class="btn-luu-text"> Lưu</span>
     </button>
 </td>
                         </form>

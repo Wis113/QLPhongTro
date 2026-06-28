@@ -196,7 +196,15 @@
             text-align: center;
         }
 
-
+    #modalHopDong .modal-dialog {
+        max-width: 1000px;
+        width: 95%;
+        margin: 1rem auto;
+    }
+    @media (max-width: 576px){
+        #modalHopDong .modal-dialog{ width: 100%; margin: 0.5rem; }
+        #invoiceContent{ padding: 16px !important; }
+    }
     </style>
     
 </head>

@@ -85,7 +85,7 @@ $stats = [
                                 <option value="">-- Mọi trạng thái --</option>
                                 <option value="hieu_luc" <?= ($_GET['trang_thai'] ?? '') === 'hieu_luc' ? 'selected' : '' ?>>Đang hiệu lực</option>
                                 <option value="het_han" <?= ($_GET['trang_thai'] ?? '') === 'het_han' ? 'selected' : '' ?>>Đã hết hạn</option>
-                                <option value="da_huy" <?= ($_GET['trang_thai'] ?? '') === 'da_huy' ? 'selected' : '' ?>>Đã hủy bỏ</option>
+                                <!-- <option value="da_huy" <?= ($_GET['trang_thai'] ?? '') === 'da_huy' ? 'selected' : '' ?>>Đã hủy bỏ</option> -->
                             </select>
                         </div>
                         

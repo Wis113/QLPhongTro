@@ -1,0 +1,354 @@
+/* ===== Responsive – iROOM (admin + client) ===== */
+
+.sidebar {
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  overflow-y: auto;
+}
+
+.main-content {
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+.sidebar-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1030;
+}
+
+.sidebar-overlay.show {
+  display: block;
+}
+
+.btn-mobile-toggle {
+  display: none;
+  background: #2c3e50;
+  color: #fff;
+  border: none;
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  font-size: 18px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+@media (max-width: 991.98px) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
+
+  .sidebar {
+    left: -240px !important;
+    transition: left 0.3s ease;
+    z-index: 1040 !important;
+  }
+
+  .sidebar.show {
+    left: 0 !important;
+  }
+
+  .main-content {
+    margin-left: 0 !important;
+    width: 100% !important;
+    padding: 14px !important;
+  }
+
+  .btn-mobile-toggle {
+    display: inline-flex;
+  }
+
+  .main-content > .d-flex.justify-content-between.align-items-center.mb-4,
+  .main-content .card > .d-flex.justify-content-between,
+  .card.p-4 > .d-flex.justify-content-between,
+  .card.p-3 > .d-flex.justify-content-between {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .main-content > .d-flex.justify-content-between.align-items-center.mb-4 {
+    padding: 12px !important;
+  }
+
+  .main-content > .d-flex.justify-content-between.align-items-center.mb-4 h5 {
+    font-size: 0.95rem;
+  }
+
+  .main-content .card.p-4,
+  .main-content .card.p-3,
+  .main-content > .card {
+    padding: 16px !important;
+  }
+
+  .d-flex.gap-2,
+  .d-flex.gap-3 {
+    flex-wrap: wrap;
+  }
+
+  .modal-dialog {
+    margin: 0.5rem auto;
+    max-width: calc(100% - 1rem);
+  }
+
+  .modal-lg,
+  .modal-xl {
+    max-width: calc(100% - 1rem);
+  }
+
+  .table-responsive {
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .table {
+    font-size: 13px;
+  }
+
+  .db-hdr {
+    flex-direction: column;
+    align-items: flex-start !important;
+    gap: 10px;
+  }
+
+  .db-main {
+    grid-template-columns: 1fr !important;
+  }
+
+  .db-kpi-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  .db-kpi-val {
+    font-size: 18px;
+  }
+
+  .db-card-bd {
+    overflow-x: auto;
+  }
+
+  .contract-print-view {
+    padding: 24px 16px !important;
+    font-size: 12pt;
+    max-width: 100%;
+  }
+
+  .emergency-support {
+    bottom: 12px;
+    right: 12px;
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+
+  #modalHopDong .modal-dialog {
+    width: 100%;
+    max-width: 100%;
+    margin: 0.5rem;
+  }
+
+  #invoiceContent {
+    padding: 16px !important;
+  }
+
+  .swal2-popup {
+    width: 92% !important;
+    max-width: 360px;
+  }
+
+  .container-fluid.py-4,
+  .container-fluid.mt-4 {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .main-content {
+    padding: 10px !important;
+  }
+
+  .db-kpi-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  h2.h4,
+  .main-content h3,
+  .main-content h4 {
+    font-size: 1.1rem;
+  }
+
+  .btn-sm {
+    font-size: 12px;
+    padding: 0.35rem 0.6rem;
+  }
+
+  .row > .col-6 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .main-content .btn-danger.btn-sm .fa-sign-out-alt + *,
+  .main-content .btn-danger.btn-sm {
+    font-size: 0;
+  }
+
+  .main-content .btn-danger.btn-sm .fa-sign-out-alt {
+    font-size: 14px;
+    margin: 0 !important;
+  }
+
+  .main-content .btn-danger.btn-sm .fa-sign-out-alt::after {
+    content: none;
+  }
+
+  .pagination {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px;
+  }
+
+  .emergency-support {
+    left: 12px;
+    right: 12px;
+    text-align: center;
+    border-radius: 12px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
+
+  body.login-page,
+  body:has(> .card:only-child) {
+    padding: 16px;
+  }
+}
+
+/* ===== Bảng nhập chỉ số điện / nước ===== */
+.table-chi-so .input-chi-so {
+  min-width: 80px;
+  text-align: center;
+}
+
+@media (max-width: 991.98px) {
+  .table-chi-so-wrap {
+    overflow-x: visible;
+    margin: 0 -4px;
+  }
+
+  .table-chi-so {
+    table-layout: fixed;
+    width: 100%;
+    font-size: 12px;
+  }
+
+  .table-chi-so th,
+  .table-chi-so td {
+    padding: 0.35rem 0.2rem;
+    vertical-align: middle;
+  }
+
+  .table-chi-so .col-stt,
+  .table-chi-so .col-thoigian {
+    display: none;
+  }
+
+  .table-chi-so .col-phong {
+    width: 18%;
+    word-break: break-word;
+    font-size: 11px;
+    line-height: 1.2;
+  }
+
+  .table-chi-so .col-cu {
+    width: 22%;
+  }
+
+  .table-chi-so .col-moi {
+    width: 24%;
+  }
+
+  .table-chi-so .col-sudung {
+    width: 12%;
+    font-weight: 700;
+    font-size: 13px;
+  }
+
+  .table-chi-so .col-action {
+    width: 14%;
+  }
+
+  .table-chi-so .input-chi-so {
+    min-width: 0;
+    width: 100%;
+    max-width: 100%;
+    padding: 0.45rem 0.25rem;
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .table-chi-so thead th {
+    font-size: 10px;
+    line-height: 1.2;
+    white-space: normal;
+  }
+
+  .table-chi-so .col-cu .input-chi-so {
+    background-color: #f8f9fa;
+    font-size: 14px;
+  }
+
+  .table-chi-so .btn-luu-chi-so {
+    padding: 0.35rem 0.45rem;
+  }
+
+  .table-chi-so .btn-luu-text {
+    display: none;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .table-chi-so thead .col-cu {
+    font-size: 0;
+  }
+
+  .table-chi-so thead .col-cu::before {
+    content: "Cũ";
+    font-size: 10px;
+  }
+
+  .table-chi-so thead .col-moi {
+    font-size: 0;
+  }
+
+  .table-chi-so thead .col-moi::before {
+    content: "Mới";
+    font-size: 10px;
+  }
+
+  .table-chi-so thead .col-sudung {
+    font-size: 0;
+  }
+
+  .table-chi-so thead .col-sudung::before {
+    content: "SD";
+    font-size: 10px;
+  }
+
+  .table-chi-so thead .col-action {
+    font-size: 0;
+  }
+
+  .table-chi-so thead .col-action::before {
+    content: "Lưu";
+    font-size: 10px;
+  }
+}

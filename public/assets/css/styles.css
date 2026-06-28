@@ -125,3 +125,58 @@ button:hover {
   cursor: pointer;
   text-decoration: none;
 }
+
+@media (max-width: 768px) {
+  body {
+    padding: 16px;
+    align-items: flex-start;
+    padding-top: 24px;
+  }
+
+  .card {
+    max-width: 100%;
+    padding: 24px 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
+
+  body {
+    padding: 16px;
+    box-sizing: border-box;
+  }
+
+  .card {
+    width: 100% !important;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 24px 18px !important;
+    box-sizing: border-box;
+    border-radius: 14px;
+  }
+
+  .title {
+    font-size: 18px;
+  }
+
+  .tabs {
+    flex-wrap: nowrap;
+  }
+
+  .tab {
+    font-size: 13px;
+    padding: 8px 4px;
+  }
+
+  .input-group input {
+    font-size: 16px;
+  }
+
+  button {
+    width: 100%;
+  }
+}

@@ -169,4 +169,24 @@ else:
     </table>
 
 </div>
+
+<style>
+@media (max-width: 576px){
+    .contract-print-view, .contract-inner{
+        padding: 20px 14px !important;
+        font-size: 11pt !important;
+        margin: 10px !important;
+    }
+    .c-main-title{ font-size: 13pt !important; }
+    .member-table{
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+    .member-table th, .member-table td{
+        font-size: 10.5pt;
+        padding: 4px 6px;
+    }
+    .info-line{ flex-wrap: wrap; }
+}
 <?php endif; ?>

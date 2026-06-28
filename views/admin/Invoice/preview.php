@@ -83,6 +83,24 @@ body {
     padding: 60px !important; /* Tăng khoảng cách để tờ hóa đơn có không gian "thở" */
     margin: 40px auto !important;
 }
+
+@media (max-width: 576px){
+    #invoice-print .invoice-container{
+        padding: 16px !important;
+        margin: 10px auto !important;
+        border-radius: 10px !important;
+    }
+    /* Ép 2 cột thông tin (Phòng/Họ tên vs Ngày lập/Hạn) xếp dọc trên mobile */
+    .invoice-container div[style*="grid-template-columns"]{
+        display: block !important;
+    }
+    .invoice-container table td{
+        font-size: 12px !important;
+        padding: 6px !important;
+    }
+    .invoice-container h2{ font-size: 18px !important; }
+}
+
 }
 </style>
 

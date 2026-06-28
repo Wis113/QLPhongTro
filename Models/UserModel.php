@@ -46,7 +46,7 @@ class UserModel {
         }
     }
 
-
+    // Đối chieyes với đăng nhập
     public function user_lay_theo_email($email) {
         $sql = "SELECT * FROM tai_khoan WHERE email = :email LIMIT 1";
         $stmt = $this->db->prepare($sql);

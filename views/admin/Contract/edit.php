@@ -44,11 +44,9 @@ if (!$hd): ?>
             <label class="form-label fw-bold mb-1 text-secondary">
                 <i class="fa fa-users me-1"></i>Thành viên ở ghép (Bên C)
             </label>
-            <select name="thanh_vien_ghep[]" 
-                    id="edit_thanh_vien_ghep" 
-                    class="form-select form-select-sm" 
-                    multiple="multiple"
-                    data-placeholder="-- Chọn thành viên ở ghép cùng phòng --">
+            <select name="thanh_vien_ghep[]" id="edit_thanh_vien_ghep" 
+                class="form-select form-select-sm" multiple="multiple"
+                data-placeholder="-- Chọn thành viên ở ghép cùng phòng --">
                 <?php if (!empty($danh_sach_user) && is_array($danh_sach_user)): ?>
                     <?php foreach ($danh_sach_user as $u): 
                         $uid = (int)($u['id'] ?? 0);
@@ -91,18 +89,24 @@ if (!$hd): ?>
             setTimeout(khoiTaoSelect2Edit, 100);
             return;
         }
-        $('#edit_thanh_vien_ghep').select2({
+        
+        var $select = $('#edit_thanh_vien_ghep');
+        var $modal = $select.closest('.modal');
+
+        $select.select2({
             theme: 'bootstrap-5',
             width: '100%',
-            placeholder: $('#edit_thanh_vien_ghep').data('placeholder'),
+            placeholder: $select.data('placeholder'),
             closeOnSelect: false,
-            allowClear: true
+            allowClear: true,
+            dropdownParent: $modal.length ? $modal : $(document.body) 
         }).on('change', function() {
             var so_luong = $(this).val() ? $(this).val().length : 0;
             $('#edit_tb_so_luong').text('Hiện có: ' + so_luong + ' thành viên ở ghép');
         });
     }
-    khoiTaoSelect2Edit();
+    
+    setTimeout(khoiTaoSelect2Edit, 150);
 })();
 </script>
 <?php endif; ?>

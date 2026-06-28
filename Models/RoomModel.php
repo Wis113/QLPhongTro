@@ -221,6 +221,7 @@ class RoomModel
         $stmt->execute();
         return $stmt->fetch(PDO::FETCH_ASSOC);
     }
+    
     public function getActiveContracts()
     {
         $sql = "SELECT hd.*, p.ten_phong, p.gia_thue 
